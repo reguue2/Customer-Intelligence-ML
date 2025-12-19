@@ -98,3 +98,6 @@ plt.show()
 cluster_summary = df.groupby("cluster")[behavior_features].mean()
 print("\nResumen medio por cluster:")
 print(cluster_summary)
+
+df.to_parquet("../../data/processed/customers_supervised.parquet",index=False)
+print("Parquet guardado.")
