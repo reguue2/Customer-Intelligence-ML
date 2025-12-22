@@ -76,6 +76,10 @@ X_final = pd.concat([X_num_scaled_df, X_cat_encoded], axis=1)
 out_df = X_final.copy()
 out_df[target] = y.values
 
+# Convertir booleanos a 0/1
+bool_cols = out_df.select_dtypes(include=["bool"]).columns
+out_df[bool_cols] = out_df[bool_cols].astype(int)
+
 out_df.to_parquet(
     "../../data/processed/customers_classification_v2.parquet",
     index=False
