@@ -43,7 +43,7 @@ Características
 
 Estructura del repositorio
 --------------------------
-Ejemplo de estructura esperada (puede variar ligeramente):
+Ejemplo de estructura esperada:
 
 - data/
   - raw/                 # datos originales (no versionados normalmente)
